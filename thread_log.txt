@@ -1,0 +1,14 @@
+2026-12-02T21:30:11.439501 - Worker 1 - Thread started.
+2026-12-02T21:30:11.447318 - Worker 2 - Thread started.
+2026-12-02T21:30:11.448028 - Worker 2 - Performing task 1
+2026-12-02T21:30:11.448255 - Worker 1 - Performing task 1
+2026-12-02T21:30:12.453821 - Worker 1 - Performing task 2
+2026-12-02T21:30:12.454721 - Worker 2 - Performing task 2
+2026-12-02T21:30:13.456941 - Worker 1 - Performing task 3
+2026-12-02T21:30:13.460090 - Worker 2 - Performing task 3
+2026-12-02T21:30:14.460548 - Worker 1 - Performing task 4
+2026-12-02T21:30:14.465440 - Worker 2 - Performing task 4
+2026-12-02T21:30:15.466542 - Worker 1 - Performing task 5
+2026-12-02T21:30:15.467241 - Worker 2 - Performing task 5
+2026-12-02T21:30:16.472 - Worker 1 - Thread completed.
+2026-12-02T21:30:16.472894 - Worker 2 - Thread completed.
